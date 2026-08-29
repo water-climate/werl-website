@@ -1,0 +1,51 @@
+[
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "Courses at Gyeonggi University, Department of Civil Engineering.\n\nUndergraduate\n\nApplied Hydrology 응용수문학\nThird-year undergraduate. Rainfall-runoff processes, frequency analysis, and hydrologic design, taught with hands-on data analysis in R. Students work with real observed records rather than textbook tables.\n(Add the semester it runs and a link to the syllabus.)\n\n\nDigital Water Environment Design\n(Course description goes here.)\n\nCourse materials\nLecture notes and R scripts are shared through the course pages. If you would like to reuse any of the teaching material, please get in touch."
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "This list is generated from references.bib. To add a paper, copy its BibTeX entry from the journal or Google Scholar and paste it into that file — nothing on this page needs to change.\nUnderlined names are lab members. * denotes corresponding author.\n\n\n\nSung, Kyungmin. 2025. “Conference Papers Use Inproceedings.” In Proceedings of the Conference. Seoul, Korea.\n\n\nSung, Kyungmin, and A. N. Coauthor. 2026. “Replace This Entry with a Real Publication.” Journal Name 00: 1–15. https://doi.org/10.0000/example."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Water-Energy Resilience Lab",
+    "section": "",
+    "text": "Climate change is redrawing the statistics of floods, droughts, and heat. WERL builds the methods needed to estimate those shifting extremes, traces how they cascade through coupled water and energy systems, and turns the results into decisions that can be defended in law and policy.\n\nEDIT ME — the paragraph above is the one thing every visitor reads. Rewrite it in your own voice before you publish.\n\nWhat we work on\nWe study hydroclimate extremes under nonstationary conditions — the situation where the historical record can no longer be assumed to describe the future. Our work spans statistical hydrology, compound and cascading hazard analysis, water-energy systems, and the translation of climate risk into Korean institutional frameworks.\nSee the full research overview →\n\nProspective students. We are recruiting graduate students interested in statistical hydrology, climate risk, and water-energy systems. A background in civil or environmental engineering is common but not required; comfort with R or Python matters more. Please email a short note about your interests along with a CV.\nContact and application details →\n\n\nRecent\n\n(Add a lab update here — a new paper, a student joining, a talk.)\n(Two or three recent items is plenty. Delete this section if it will go stale.)\n\n\nAffiliation\nThe lab is based in the Department of Civil Engineering at Gyeonggi University (Suwon campus). Kyungmin Sung also holds a research appointment at the Korea Environment Institute (KEI) in the water management research division, and the lab’s policy-facing work is carried out in that context."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Email\nsungk [at] kyonggi.ac.kr\n(Writing the address this way instead of as a live mailto: link cuts down on scraped spam. If you would rather have it clickable, replace it.)\n\nAddress\nDepartment of Civil Engineering\nGyeonggi University, Suwon Campus\n154-42 Gwanggyosan-ro, Yeongtong-gu, Suwon, Gyeonggi-do, Republic of Korea\n(Confirm the building and room number before publishing.)\n\nJoining the lab\nProspective graduate students. Email a CV and a short paragraph on what you would like to work on and why. Specific is better than broad — naming a paper or a problem that interests you tells us more than a list of keywords. Applications go through the Gyeonggi University graduate admissions process; please contact us before applying so we can discuss fit.\nUndergraduate researchers. Students who have taken Applied Hydrology are welcome to ask about project work. Comfort with R is the main prerequisite.\nVisiting researchers and collaborators. Get in touch directly."
+  },
+  {
+    "objectID": "index-ko.html",
+    "href": "index-ko.html",
+    "title": "물-에너지 회복력 연구실",
+    "section": "",
+    "text": "기후변화는 홍수, 가뭄, 폭염의 통계 자체를 바꾸고 있습니다. WERL은 변화하는 극한사상을 추정하는 방법론을 개발하고, 그 영향이 물과 에너지 시스템을 따라 어떻게 전파되는지 추적하며, 그 결과를 제도와 정책이 실제로 사용할 수 있는 형태로 옮깁니다.\n\n\n연구 분야\n\n비정상성 극한 수문기후 — 시간에 따라 변하는 매개변수를 갖는 GEV·Gumbel 모형, 베이지안 불확실성 추정, GAM 기반 비선형 경향 분석, 표준강수지수 계열 가뭄지수의 거동\n복합·연쇄 재해 — 폭염과 극한강우의 동시 발생, 가뭄-산불 복합위험, 도시 침수 시 기반시설의 연쇄 파손\n물-에너지 시스템 — 물-에너지 넥서스, 수력 및 양수발전, 설계 범위를 벗어난 수문 극한사상 하에서의 연계 시스템 회복력\n기후위험의 법·정책 전환 — 홍수완충공간 정책 분석, 하천법 및 수자원법 개정안 검토, 도시 기후 회복력\n\n영문 연구 소개 페이지 →\n\n대학원생 모집. 통계수문학, 기후위험, 물-에너지 시스템에 관심 있는 대학원생을 모집하고 있습니다. 토목·환경공학 전공이 일반적이지만 필수는 아니며, R이나 파이썬을 다뤄본 경험이 더 중요합니다. 관심 분야를 짧게 적은 메일과 이력서를 보내주세요.\n문의: sungk [at] kyonggi.ac.kr\n\n\n소속\n경기대학교 수원캠퍼스 토목공학과. 한국환경연구원(KEI) 물관리연구 부문 연구직을 겸하고 있으며, 정책 관련 연구는 주로 그 틀 안에서 수행됩니다."
+  },
+  {
+    "objectID": "people.html",
+    "href": "people.html",
+    "title": "People",
+    "section": "",
+    "text": "Principal investigator\n\n\n\nKyungmin Sung 성경민\nAssistant Professor, Gyeonggi University · Research Fellow, KEI\nKyungmin works on the statistics of hydroclimate extremes and on the water-energy systems those extremes act upon, with a parallel track translating climate risk into Korean water policy.\n(Two or three sentences is the right length. Add degrees, prior positions, and links to CV, Google Scholar, and ORCID below.)\nCV · Google Scholar · ORCID · GitHub\n\n\n\nGraduate students\n(Copy the block below for each student. Delete this section until the first student joins — an empty People page reads better than a placeholder one.)\n\n\nCollaborators\n\nJiHyun Kim — Kyung Hee University\n\n\nAlumni\n(Add graduates here with their year and current position. This section matters more than people expect — prospective students read it to see where the lab sends them.)"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Four axes organize the lab’s work. They are not separate projects — most studies draw on two or three of them at once.\n\nNonstationary hydroclimate extremes\nDesign values for flood and drought are still largely estimated under the assumption that the climate record is stationary. We develop and apply methods that relax that assumption: nonstationary GEV and Gumbel models with time-varying or covariate-driven parameters, Bayesian estimation of parameter uncertainty, and generalized additive models for nonlinear trends in extremes.\nApplications include return-period flood estimation on Korean river basins and the behavior of standardized drought indices under a shifting baseline.\nMethods: nonstationary GEV · Gumbel · Bayesian inference · GAM · SPI/SPEI\n\n\nCompound and cascading hazards\nSingle-hazard analysis understates risk when hazards arrive together or trigger one another. We quantify dependence between co-occurring extremes — heatwaves with extreme precipitation, drought with wildfire — and model how an initiating hazard propagates through connected infrastructure.\nA related strand examines infrastructure cascade failure under urban flooding, where the loss of one asset degrades the systems that depend on it.\nMethods: copula dependence models · compound event definitions · network cascade analysis\n\n\nWater-energy systems\nWater and energy systems constrain each other, and climate extremes hit both at once. We study the water-energy nexus with particular attention to hydropower and pumped-storage hydropower (PSH), asking how resilient these coupled systems remain when hydrologic extremes fall outside the range they were designed for.\nFocus: hydropower · pumped-storage hydropower · coupled system resilience\n\n\nClimate risk in law and policy\nRisk estimates change nothing unless institutions can act on them. We work on translating climate science into Korean legal and institutional frameworks, including analysis of flood buffer space (홍수완충공간) policy and drafting support for amendments to the River Act and the Water Resources Act.\nThis work is carried out largely through the Korea Environment Institute.\nFocus: 홍수완충공간 · 하천법 · 수자원법 · urban climate resilience\n\n\nA note on this page\nKeep each axis to roughly the length above. Prospective students and collaborators skim; the job of this page is to let them decide within a minute whether their interests overlap with yours. Link individual papers from Publications rather than describing them here."
+  }
+]

@@ -1,0 +1,28 @@
+---
+title: "Teaching"
+---
+
+Courses at Gyeonggi University, Department of Civil Engineering.
+
+<hr>
+
+[]{.eyebrow}Undergraduate
+
+### Applied Hydrology 응용수문학
+
+Third-year undergraduate. Rainfall-runoff processes, frequency analysis, and
+hydrologic design, taught with hands-on data analysis in R. Students work with
+real observed records rather than textbook tables.
+
+*(Add the semester it runs and a link to the syllabus.)*
+
+### Digital Water Environment Design
+
+*(Course description goes here.)*
+
+<hr>
+
+[]{.eyebrow}Course materials
+
+Lecture notes and R scripts are shared through the course pages. If you would
+like to reuse any of the teaching material, please get in touch.

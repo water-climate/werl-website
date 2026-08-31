@@ -1,0 +1,41 @@
+---
+title: "Water-Energy Resilience Lab"
+title-block-banner: images/banner.jpg
+title-block-banner-color: white
+---
+
+::: {.lead-statement}
+Climate change is redrawing the statistics of floods, droughts, and heat.
+WERL builds the methods needed to estimate those shifting extremes, traces
+how they cascade through coupled water and energy systems, and turns the
+results into decisions that can be defended in law and policy.
+:::
+
+<hr>
+
+[]{.eyebrow}What we work on
+
+We study hydroclimate extremes under nonstationary conditions — the situation
+where the historical record can no longer be assumed to describe the future.
+Our work spans statistical hydrology, compound and cascading hazard analysis,
+water-energy systems, and the translation of climate risk into Korean
+institutional frameworks.
+
+[See the full research overview →](research.qmd)
+
+<hr>
+
+[]{.eyebrow}Recent
+
+- **2026** - Kyungmin Sung joined department of civil and energy engineering at Kyonggi University as an assistant professor, and the lab is now recruiting passionate students.
+
+
+<hr>
+
+::: {.notice}
+**Prospective students.** We are now open to undergraduate and graduate students interested in 
+statistical hydrology, climate risk, and water-energy systems. A background in
+civil or environmental engineering is common but not required. Please email a short note about your interests.
+
+[Contact and application details →](contact.qmd)
+:::

@@ -1,0 +1,13 @@
+---
+title: "Publications"
+bibliography: references.bib
+nocite: |
+  @*
+---
+
+<hr>
+
+::: {#refs}
+
+:::
+

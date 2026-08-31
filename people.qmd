@@ -1,0 +1,53 @@
+---
+title: "People"
+---
+
+[]{.eyebrow}Principal investigator
+
+::: {.person}
+![](images/kyungmin-sung.jpg)
+
+::: {}
+### Kyungmin Sung 성경민
+
+[]{.role}Assistant Professor, Kyonggi University
+
+Kyungmin works on the statistics of hydroclimate extremes and on the water-energy
+systems those extremes act upon, with a parallel track translating climate risk
+into social and infrastructure system.
+
+*(2022) Two or three sentences is the right length. Add degrees, prior positions, and
+links to CV, Google Scholar, and ORCID below.)*
+
+[CV](#) · [Google Scholar](https://scholar.google.com/citations?user=Wk9FDU8AAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-0465-1973) · [GitHub](https://github.com/water-climate)
+:::
+:::
+
+<hr>
+
+[]{.eyebrow}Graduate students
+
+*()*
+
+<!--
+::: {.person}
+![](images/student-name.jpg)
+
+::: {}
+### Student Name
+
+[]{.role}MS student, since 2026
+
+One line on what they work on.
+:::
+:::
+-->
+
+<hr>
+
+
+<!-- []{.eyebrow}Alumni -->
+
+<!-- *(Add graduates here with their year and current position. This section -->
+<!-- matters more than people expect — prospective students read it to see where -->
+<!-- the lab sends them.)* -->

@@ -1,0 +1,68 @@
+---
+title: "Research"
+---
+
+Four axes organize the lab's work. They are not separate projects — most
+studies draw on two or three of them at once.
+
+::: {.axis}
+### Nonstationary hydroclimate extremes
+
+Design values for flood and drought are still largely estimated under the
+assumption that the climate record is stationary. We develop and apply methods
+that relax that assumption: nonstationary GEV and Gumbel models with
+time-varying or covariate-driven parameters, Bayesian estimation of parameter
+uncertainty, and generalized additive models for nonlinear trends in extremes.
+
+Applications include return-period flood estimation on Korean river basins and
+the behavior of standardized drought indices under a shifting baseline.
+
+[]{.methods}Methods: nonstationary GEV · Gumbel · Bayesian inference · GAM · SPI/SPEI
+:::
+
+::: {.axis}
+### Compound and cascading hazards
+
+Single-hazard analysis understates risk when hazards arrive together or trigger
+one another. We quantify dependence between co-occurring extremes — heatwaves
+with extreme precipitation, drought with wildfire — and model how an initiating
+hazard propagates through connected infrastructure.
+
+A related strand examines infrastructure cascade failure under urban flooding,
+where the loss of one asset degrades the systems that depend on it.
+
+[]{.methods}Methods: copula dependence models · compound event definitions · network cascade analysis
+:::
+
+::: {.axis}
+### Water-energy systems
+
+Water and energy systems constrain each other, and climate extremes hit both at
+once. We study the water-energy nexus with particular attention to hydropower
+and pumped-storage hydropower (PSH), asking how resilient these coupled systems
+remain when hydrologic extremes fall outside the range they were designed for.
+
+[]{.methods}Focus: hydropower · pumped-storage hydropower · coupled system resilience
+:::
+
+::: {.axis}
+### Climate risk in law and policy
+
+Risk estimates change nothing unless institutions can act on them. We work on
+translating climate science into Korean legal and institutional frameworks,
+including analysis of flood buffer space (홍수완충공간) policy and drafting
+support for amendments to the River Act and the Water Resources Act.
+
+This work is carried out largely through the Korea Environment Institute.
+
+[]{.methods}Focus: 홍수완충공간 · 하천법 · 수자원법 · urban climate resilience
+:::
+
+<hr>
+
+[]{.eyebrow}A note on this page
+
+Keep each axis to roughly the length above. Prospective students and
+collaborators skim; the job of this page is to let them decide within a minute
+whether their interests overlap with yours. Link individual papers from
+[Publications](publications.qmd) rather than describing them here.

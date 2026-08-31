@@ -2,52 +2,69 @@
 title: "People"
 ---
 
-[]{.eyebrow}Principal investigator
+[]{.eyebrow}Principal Investigator
 
-::: {.person}
-![](images/kyungmin-sung.jpg)
+:::: {.pi-profile}
 
-::: {}
-### Kyungmin Sung 성경민
-
-[]{.role}Assistant Professor, Kyonggi University
-
-Kyungmin works on the statistics of hydroclimate extremes and on the water-energy
-systems those extremes act upon, with a parallel track translating climate risk
-into social and infrastructure system.
-
-*(2022) Two or three sentences is the right length. Add degrees, prior positions, and
-links to CV, Google Scholar, and ORCID below.)*
-
-[CV](#) · [Google Scholar](https://scholar.google.com/citations?user=Wk9FDU8AAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-0465-1973) · [GitHub](https://github.com/water-climate)
-:::
+::: {.pi-photo}
+![](images/kyungmin-sung.jpg){.pi-headshot}
 :::
 
-<hr>
+::: {.pi-details}
 
-[]{.eyebrow}Graduate students
+## Kyungmin Sung Ph.D.
 
-*()*
+**Assistant Professor, Kyonggi University**  
+Department of Civil and Energy Engineering
+
+### Education
+
+- **Ph.D.**, Civil, Environmental & Geodetic Engineering; Byrd Polar Research Center,  
+  The Ohio State University, USA (2022)
+
+- **M.S.C.E.**, Lyles School of Civil Engineering, Purdue University, USA (2017)  
+- **M.S.C.E.**, Civil & Environmental Engineering, Yonsei University, South Korea (2011)
+
+- **B.S.**, Civil & Environmental Engineering, Yonsei University, South Korea (2008)
+
+### Professional Experience 
+
+- **2026–Present** · Assistant Professor, Kyonggi University
+- **2023–2026** · Research Fellow, Korea Environment Institute (KEI)
+- **2022–2023** · Postdoctoral Researcher, The Ohio State University
+- **2011–2013** · Civil Design Engineer, Samsung E&A — Petrochemical Plant Design
+
+### Research Interests · 연구 관심분야
+
+- Hydroclimate extremes and climate change
+- Compound climate extremes
+- Long-term hydroclimate variability
+- Water, energy & infrastructure resilience
+
+::: {.profile-links}
+[Google Scholar](https://scholar.google.com/citations?user=Wk9FDU8AAAAJ&hl=en) ·
+[ORCID](https://orcid.org/0000-0002-0465-1973) ·
+[GitHub](https://github.com/sungk1209)
+:::
+
+:::
+::::
+
+<hr class="people-rule">
+
+[]{.eyebrow}Graduate Students
+
+*New members coming soon.*
 
 <!--
-::: {.person}
+:::: {.student-profile}
 ![](images/student-name.jpg)
 
 ::: {}
 ### Student Name
-
-[]{.role}MS student, since 2026
+[]{.role}M.S. Student, since 2026
 
 One line on what they work on.
 :::
-:::
+::::
 -->
-
-<hr>
-
-
-<!-- []{.eyebrow}Alumni -->
-
-<!-- *(Add graduates here with their year and current position. This section -->
-<!-- matters more than people expect — prospective students read it to see where -->
-<!-- the lab sends them.)* -->

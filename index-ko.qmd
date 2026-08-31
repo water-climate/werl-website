@@ -5,32 +5,67 @@ title-block-banner-color: white
 ---
 
 ::: {.lead-statement}
-기후변화는 홍수, 가뭄, 폭염의 통계 자체를 바꾸고 있습니다. WERL은 변화하는
-극한사상을 추정하는 방법론을 개발하고, 그 영향이 물과 에너지 시스템을 따라
-어떻게 전파되는지 추적하며, 그 결과를 제도와 정책이 실제로 사용할 수 있는
-형태로 옮깁니다.
+**과거에서 미래까지, 변화하는 수문기후 극한을 이해합니다.**
+
+우리 연구실은 가뭄, 홍수, 폭염과 복합기후재난이 변화하는 기후 속에서 어떻게 달라지는지 연구합니다. 또한 이러한 극한현상이 물·에너지·하천·기반시설 시스템에 미치는 영향을 분석하고, 기후위험을 줄이고 회복력을 높이기 위한 과학적 해결책을 연구합니다.
+:::
+
+::: {.lead-statement .lead-ko}
+**Understanding hydroclimate extremes across the past, present, and future.**
+
+We study how droughts, floods, heatwaves, and compound climate extremes are changing in a changing climate, and how those changes affect water, energy, rivers, and infrastructure systems.
+:::
+
+::: {.recruit-banner}
+### 학부연구생 · 대학원생 모집 / WE ARE RECRUITING
+
+**기후극한, 장기 수문기후 변화, 복합기후재난, 물–에너지 시스템 및 기반시설 회복력 연구에 함께할 학부연구생과 대학원생을 모집합니다.** 관련 경험보다 연구에 대한 호기심, 배우려는 태도, 그리고 문제를 꾸준히 파고드는 자세를 중요하게 생각합니다.
+
+Undergraduate and graduate students interested in climate extremes, long-term hydroclimate change, compound climate hazards, water–energy systems, and infrastructure resilience are welcome.
+
+[문의 및 지원 안내 →](contact.qmd)
 :::
 
 <hr>
 
-[]{.eyebrow}연구 분야
+[]{.eyebrow}연구 비전 · Research vision
 
-- **복합·연쇄 재해** — 폭염과 극한강우의 동시 발생, 가뭄-산불 복합위험, 도시
-  침수 시 기반시설의 연쇄 파손
-- **비정상성 극한 수문기후** — 시간에 따라 변하는 매개변수를 갖는 가뭄, 극한 호우, 폭염에 대한 분석
-- **물-에너지 시스템** — 물-에너지 넥서스, 수력 및 양수발전, 설계 범위를  벗어난 수문 극한사상 하에서의 물, 전기 등 연계 시스템에 대한  회복탄력성 분석석
-- **기후위험의 법·정책 전환** — 홍수완충공간 정책 분석, 하천법 및 수자원법
-  개정안 검토, 도시 기후 회복력
+## 우리가 연구하는 것 · What we study
 
+:::: {.question-grid}
+::: {.question-card}
+### 01 · 수문기후 극한과 기후변화
+**기후가 변화하면서 가뭄, 홍수, 폭염과 같은 수문기후 극한은 어떻게 달라지고 있을까?**
 
-::: {.notice}
-**대학원생 및 학부연구생 모집**
-
-WERL은 언제나 활짝 열려있습니다.
-기후변화로 인하여 사회가 겪는 리스크에 대한 분석, 극한가뭄, 호우 폭염의 장기적인 변화, 물-에너지 시스템에 관심 있는 학부 연구생과 대학원생을 모집하고 있습니다. 토목·환경공학 전공이 일반적이지만 필수는 아닙니다. 관심 있는 분은 언제든 아래 이메일로 연락주세요.
-
-문의: sungk@kyonggi.ac.kr
+How are droughts, floods, and heatwaves changing as the climate changes?
 :::
+
+::: {.question-card}
+### 02 · 복합기후재난
+**여러 기후재난이 동시에 또는 연속적으로 발생할 때 위험은 어떻게 커질까?**
+
+How do multiple climate hazards interact, overlap, and amplify risk?
+:::
+
+::: {.question-card}
+### 03 · 장기 수문기후 변동성
+**과거의 긴 기후기록은 자연적인 변동성과 최근의 변화를 이해하는 데 무엇을 알려줄 수 있을까?**
+
+What can long climate records tell us about natural variability and emerging change?
+:::
+
+::: {.question-card}
+### 04 · 물·에너지·기반시설 회복력
+**물·에너지·하천·기반시설 시스템은 기후극한에 어떻게 더 잘 대비하고 회복할 수 있을까?**
+
+How can water, energy, river, and infrastructure systems better withstand climate extremes?
+:::
+::::
+
+[전체 연구 분야 보기 →](research.qmd)
 
 <hr>
 
+[]{.eyebrow}연구 방법 · Our approach
+
+**통계수문학, 장기 기후자료, 기후모형, 복합재난 분석, 데이터 기반 방법론, 수문·기반시설 모델링**을 결합하여 기후의 변화가 실제 사회와 시스템의 위험으로 어떻게 이어지는지를 연구합니다.

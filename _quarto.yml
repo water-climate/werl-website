@@ -18,10 +18,10 @@ website:
     right:
       - href: index.qmd
         text: "Home"
-      - href: research.qmd
-        text: "Research"
       - href: people.qmd
         text: "People"
+      - href: research.qmd
+        text: "Research"
       - href: publications.qmd
         text: "Publications"
       - href: teaching.qmd
@@ -42,7 +42,6 @@ format:
       - cosmo
       - theme.scss
     toc: false
-    css: styles.css
     link-external-newwindow: true
     grid:
       body-width: 900px

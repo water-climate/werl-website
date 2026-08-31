@@ -4,32 +4,32 @@ title: "Contact"
 
 []{.eyebrow}Email
 
-sungk [at] kyonggi.ac.kr
-
-*(Writing the address this way instead of as a live `mailto:` link cuts down
-on scraped spam. If you would rather have it clickable, replace it.)*
+sungk@kyonggi.ac.kr
 
 <hr>
 
 []{.eyebrow}Address
 
-Department of Civil Engineering \
-Gyeonggi University, Suwon Campus \
+Department of Civil and Energy Engineering  
+Kyonggi University, Suwon Campus  
 154-42 Gwanggyosan-ro, Yeongtong-gu, Suwon, Gyeonggi-do, Republic of Korea
-
-*(Confirm the building and room number before publishing.)*
 
 <hr>
 
-[]{.eyebrow}Joining the lab
+[]{.eyebrow}Joining the lab · 연구실 지원
 
-**Prospective graduate students.** Email a CV and a short paragraph on what
-you would like to work on and why. Specific is better than broad — naming a
-paper or a problem that interests you tells us more than a list of keywords.
-Applications go through the Gyeonggi University graduate admissions process;
-please contact us before applying so we can discuss fit.
+### Graduate students · 대학원생
 
-**Undergraduate researchers.** Students who have taken Applied Hydrology are
-welcome to ask about project work. Comfort with R is the main prerequisite.
+Prospective graduate students interested in **long-term climate variability, compound climate hazards, water–energy systems, or infrastructure resilience** are encouraged to contact us before applying. Please email a CV and a short paragraph describing the broad research area you are interested in.
 
-**Visiting researchers and collaborators.** Get in touch directly.
+**수문기후 극한, 장기 기후변동, 복합기후재난, 물–에너지 시스템, 기반시설 회복력**에 관심 있는 대학원생을 모집합니다. 관심이 있는 학생은 CV와 함께 관심 있는 연구분야와 그 이유를 간단히 적어 이메일로 보내주세요.
+
+### Undergraduate researchers · 학부연구생
+
+Undergraduate students who want to gain research experience are welcome. Experience with R, Python, GIS, or statistics is helpful, but not required; willingness to learn and sustained curiosity are more important.
+
+기후 재난에 대한 시공간 분석, 물-에너지와 기반시설 회복력에 관련한 연구 경험을 쌓고 싶은 학부생 역시 언제든지 환영합니다. 
+
+### Visiting researchers and collaborators
+
+Researchers interested in collaboration are welcome to get in touch directly.

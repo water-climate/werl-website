@@ -2,23 +2,19 @@
 title: "Teaching"
 ---
 
-Courses at Gyeonggi University, Department of Civil Engineering.
+Courses at Kyonggi University, Department of Civil and Energy Engineering.
 
 <hr>
 
-[]{.eyebrow}Undergraduate
+[]{.eyebrow}
 
-### Applied Hydrology 응용수문학
+### Environmental Hydraulics 환경수리학
 
-Third-year undergraduate. Rainfall-runoff processes, frequency analysis, and
-hydrologic design, taught with hands-on data analysis in R. Students work with
-real observed records rather than textbook tables.
+*(2026, Fall)*
 
-*(Add the semester it runs and a link to the syllabus.)*
+### Digital Water Environment Design 디지털물환경디자인인
 
-### Digital Water Environment Design
-
-*(Course description goes here.)*
+*(2026, Fall)*
 
 <hr>
 

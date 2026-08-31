@@ -2,67 +2,60 @@
 title: "Research"
 ---
 
-Four axes organize the lab's work. They are not separate projects — most
-studies draw on two or three of them at once.
+Our research is organized around four broad, connected themes. Together they examine how hydroclimate extremes change over time, how multiple hazards interact, and how climate information can be translated into more resilient water and infrastructure systems.
 
-::: {.axis}
-### Nonstationary hydroclimate extremes
+:::: {.research-grid}
 
-Design values for flood and drought are still largely estimated under the
-assumption that the climate record is stationary. We develop and apply methods
-that relax that assumption: nonstationary GEV and Gumbel models with
-time-varying or covariate-driven parameters, Bayesian estimation of parameter
-uncertainty, and generalized additive models for nonlinear trends in extremes.
+::: {.research-card}
+### 1. Hydroclimate Extremes & Climate Change
+#### 수문기후 극한과 기후변화
 
-Applications include return-period flood estimation on Korean river basins and
-the behavior of standardized drought indices under a shifting baseline.
+We study how the frequency, magnitude, duration, and timing of **droughts, floods, extreme precipitation, and heatwaves** change under a nonstationary climate.
 
-[]{.methods}Methods: nonstationary GEV · Gumbel · Bayesian inference · GAM · SPI/SPEI
+Our work develops and applies statistical approaches that move beyond the assumption that the past climate is an unchanging reference for the future. Applications span observational records, climate-model simulations, and water-resource planning.
+
+[]{.methods}**Methods:** statistical hydrology · nonstationary analysis · extreme-value statistics · Bayesian inference · GAM · SPI/SPEI · climate-model ensembles
 :::
 
-::: {.axis}
-### Compound and cascading hazards
+::: {.research-card}
+### 2. Compound Climate Extremes
+#### 복합기후재난
 
-Single-hazard analysis understates risk when hazards arrive together or trigger
-one another. We quantify dependence between co-occurring extremes — heatwaves
-with extreme precipitation, drought with wildfire — and model how an initiating
-hazard propagates through connected infrastructure.
+Climate risks can become more severe when multiple hazards occur together, follow one another, or interact across systems. We investigate the **dependence, sequencing, and spatial–temporal structure of compound climate extremes** and their implications for society and the environment.
 
-A related strand examines infrastructure cascade failure under urban flooding,
-where the loss of one asset degrades the systems that depend on it.
+The aim is to better characterize risks that may be underestimated when hazards are studied independently.
 
-[]{.methods}Methods: copula dependence models · compound event definitions · network cascade analysis
+[]{.methods}**Methods:** compound-event analysis · multivariate statistics · dependence analysis · atmospheric diagnostics · event-based analysis
 :::
 
-::: {.axis}
-### Water-energy systems
+::: {.research-card}
+### 3. Long-term Hydroclimate Variability
+#### 장기 수문기후 변동성
 
-Water and energy systems constrain each other, and climate extremes hit both at
-once. We study the water-energy nexus with particular attention to hydropower
-and pumped-storage hydropower (PSH), asking how resilient these coupled systems
-remain when hydrologic extremes fall outside the range they were designed for.
+Instrumental observations represent only a small part of the variability that hydroclimate systems can experience. We use **long observational records, historical information, paleoclimate reconstructions, reanalysis, and climate simulations** to place recent change in a longer-term context.
 
-[]{.methods}Focus: hydropower · pumped-storage hydropower · coupled system resilience
+This perspective helps distinguish long-term variability from emerging change and improves our understanding of the range of hydroclimate conditions that water systems may need to withstand.
+
+[]{.methods}**Methods:** paleoclimate and historical data · reconstruction · long-term time-series analysis · observations · reanalysis · climate simulations
 :::
 
-::: {.axis}
-### Climate risk in law and policy
+::: {.research-card}
+### 4. Water, Energy & Infrastructure Resilience
+#### 물·에너지·기반시설 회복력
 
-Risk estimates change nothing unless institutions can act on them. We work on
-translating climate science into Korean legal and institutional frameworks,
-including analysis of flood buffer space (홍수완충공간) policy and drafting
-support for amendments to the River Act and the Water Resources Act.
+We study how climate extremes affect **rivers, reservoirs, water supply, hydropower and energy systems, and connected infrastructure**, and how planning and management can reduce vulnerability.
 
-This work is carried out largely through the Korea Environment Institute.
+Our research links climate and hydrologic information with system modeling to identify vulnerabilities, evaluate adaptation options, and support more resilient infrastructure and water-resource management.
 
-[]{.methods}Focus: 홍수완충공간 · 하천법 · 수자원법 · urban climate resilience
+[]{.methods}**Methods:** hydrologic/hydraulic modeling · water–energy systems · infrastructure resilience · climate stress testing · adaptation analysis
 :::
+
+::::
 
 <hr>
 
-[]{.eyebrow}A note on this page
+[]{.eyebrow}Cross-cutting toolkit
 
-Keep each axis to roughly the length above. Prospective students and
-collaborators skim; the job of this page is to let them decide within a minute
-whether their interests overlap with yours. Link individual papers from
-[Publications](publications.qmd) rather than describing them here.
+Across these themes, we use **statistical hydrology, long-term climate data, climate-model ensembles, data-driven analysis, atmospheric diagnostics, hydrologic and hydraulic models, and resilience analysis.**
+
+The common goal is to connect **changing climate → hydroclimate extremes → system impacts → resilience** while keeping individual research questions flexible as the lab develops.

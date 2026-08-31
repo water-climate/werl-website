@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./images/favicon.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
@@ -69,7 +68,6 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
-<link rel="stylesheet" href="styles.css">
 </head>
 
 <body class="nav-fixed fullcontent">
@@ -79,9 +77,6 @@ ul.task-list li input[type="checkbox"] {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a href="./index.html" class="navbar-brand navbar-brand-logo">
-    <img src="./images/logo.png" alt="" class="navbar-logo">
-    </a>
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Water-Energy Resilience Lab</span>
     </a>
@@ -91,18 +86,18 @@ ul.task-list li input[type="checkbox"] {
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="./index.html"> 
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link active" href="./research.html" aria-current="page"> 
-<span class="menu-text">Research</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="./people.html"> 
 <span class="menu-text">People</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./research.html" aria-current="page"> 
+<span class="menu-text">Research</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./publications.html"> 
@@ -116,8 +111,6 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="./contact.html"> 
 <span class="menu-text">Contact</span></a>
   </li>  
-</ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="./index-ko.html"> 
 <span class="menu-text">KO</span></a>
@@ -156,33 +149,49 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Four axes organize the lab’s work. They are not separate projects — most studies draw on two or three of them at once.</p>
-<section id="nonstationary-hydroclimate-extremes" class="level3 axis">
-<h3 class="anchored" data-anchor-id="nonstationary-hydroclimate-extremes">Nonstationary hydroclimate extremes</h3>
-<p>Design values for flood and drought are still largely estimated under the assumption that the climate record is stationary. We develop and apply methods that relax that assumption: nonstationary GEV and Gumbel models with time-varying or covariate-driven parameters, Bayesian estimation of parameter uncertainty, and generalized additive models for nonlinear trends in extremes.</p>
-<p>Applications include return-period flood estimation on Korean river basins and the behavior of standardized drought indices under a shifting baseline.</p>
-<p><span class="methods"></span>Methods: nonstationary GEV · Gumbel · Bayesian inference · GAM · SPI/SPEI</p>
+<p>Our research is organized around four broad, connected themes. Together they examine how hydroclimate extremes change over time, how multiple hazards interact, and how climate information can be translated into more resilient water and infrastructure systems.</p>
+<div class="research-grid">
+<section id="hydroclimate-extremes-climate-change" class="level3 research-card">
+<h3 class="anchored" data-anchor-id="hydroclimate-extremes-climate-change">1. Hydroclimate Extremes &amp; Climate Change</h3>
+<section id="수문기후-극한과-기후변화" class="level4">
+<h4 class="anchored" data-anchor-id="수문기후-극한과-기후변화">수문기후 극한과 기후변화</h4>
+<p>We study how the frequency, magnitude, duration, and timing of <strong>droughts, floods, extreme precipitation, and heatwaves</strong> change under a nonstationary climate.</p>
+<p>Our work develops and applies statistical approaches that move beyond the assumption that the past climate is an unchanging reference for the future. Applications span observational records, climate-model simulations, and water-resource planning.</p>
+<p><span class="methods"></span><strong>Methods:</strong> statistical hydrology · nonstationary analysis · extreme-value statistics · Bayesian inference · GAM · SPI/SPEI · climate-model ensembles</p>
 </section>
-<section id="compound-and-cascading-hazards" class="level3 axis">
-<h3 class="anchored" data-anchor-id="compound-and-cascading-hazards">Compound and cascading hazards</h3>
-<p>Single-hazard analysis understates risk when hazards arrive together or trigger one another. We quantify dependence between co-occurring extremes — heatwaves with extreme precipitation, drought with wildfire — and model how an initiating hazard propagates through connected infrastructure.</p>
-<p>A related strand examines infrastructure cascade failure under urban flooding, where the loss of one asset degrades the systems that depend on it.</p>
-<p><span class="methods"></span>Methods: copula dependence models · compound event definitions · network cascade analysis</p>
 </section>
-<section id="water-energy-systems" class="level3 axis">
-<h3 class="anchored" data-anchor-id="water-energy-systems">Water-energy systems</h3>
-<p>Water and energy systems constrain each other, and climate extremes hit both at once. We study the water-energy nexus with particular attention to hydropower and pumped-storage hydropower (PSH), asking how resilient these coupled systems remain when hydrologic extremes fall outside the range they were designed for.</p>
-<p><span class="methods"></span>Focus: hydropower · pumped-storage hydropower · coupled system resilience</p>
+<section id="compound-climate-extremes" class="level3 research-card">
+<h3 class="anchored" data-anchor-id="compound-climate-extremes">2. Compound Climate Extremes</h3>
+<section id="복합기후재난" class="level4">
+<h4 class="anchored" data-anchor-id="복합기후재난">복합기후재난</h4>
+<p>Climate risks can become more severe when multiple hazards occur together, follow one another, or interact across systems. We investigate the <strong>dependence, sequencing, and spatial–temporal structure of compound climate extremes</strong> and their implications for society and the environment.</p>
+<p>The aim is to better characterize risks that may be underestimated when hazards are studied independently.</p>
+<p><span class="methods"></span><strong>Methods:</strong> compound-event analysis · multivariate statistics · dependence analysis · atmospheric diagnostics · event-based analysis</p>
 </section>
-<section id="climate-risk-in-law-and-policy" class="level3 axis">
-<h3 class="anchored" data-anchor-id="climate-risk-in-law-and-policy">Climate risk in law and policy</h3>
-<p>Risk estimates change nothing unless institutions can act on them. We work on translating climate science into Korean legal and institutional frameworks, including analysis of flood buffer space (홍수완충공간) policy and drafting support for amendments to the River Act and the Water Resources Act.</p>
-<p>This work is carried out largely through the Korea Environment Institute.</p>
-<p><span class="methods"></span>Focus: 홍수완충공간 · 하천법 · 수자원법 · urban climate resilience</p>
 </section>
+<section id="long-term-hydroclimate-variability" class="level3 research-card">
+<h3 class="anchored" data-anchor-id="long-term-hydroclimate-variability">3. Long-term Hydroclimate Variability</h3>
+<section id="장기-수문기후-변동성" class="level4">
+<h4 class="anchored" data-anchor-id="장기-수문기후-변동성">장기 수문기후 변동성</h4>
+<p>Instrumental observations represent only a small part of the variability that hydroclimate systems can experience. We use <strong>long observational records, historical information, paleoclimate reconstructions, reanalysis, and climate simulations</strong> to place recent change in a longer-term context.</p>
+<p>This perspective helps distinguish long-term variability from emerging change and improves our understanding of the range of hydroclimate conditions that water systems may need to withstand.</p>
+<p><span class="methods"></span><strong>Methods:</strong> paleoclimate and historical data · reconstruction · long-term time-series analysis · observations · reanalysis · climate simulations</p>
+</section>
+</section>
+<section id="water-energy-infrastructure-resilience" class="level3 research-card">
+<h3 class="anchored" data-anchor-id="water-energy-infrastructure-resilience">4. Water, Energy &amp; Infrastructure Resilience</h3>
+<section id="물에너지기반시설-회복력" class="level4">
+<h4 class="anchored" data-anchor-id="물에너지기반시설-회복력">물·에너지·기반시설 회복력</h4>
+<p>We study how climate extremes affect <strong>rivers, reservoirs, water supply, hydropower and energy systems, and connected infrastructure</strong>, and how planning and management can reduce vulnerability.</p>
+<p>Our research links climate and hydrologic information with system modeling to identify vulnerabilities, evaluate adaptation options, and support more resilient infrastructure and water-resource management.</p>
+<p><span class="methods"></span><strong>Methods:</strong> hydrologic/hydraulic modeling · water–energy systems · infrastructure resilience · climate stress testing · adaptation analysis</p>
+</section>
+</section>
+</div>
 <hr>
-<p><span class="eyebrow"></span>A note on this page</p>
-<p>Keep each axis to roughly the length above. Prospective students and collaborators skim; the job of this page is to let them decide within a minute whether their interests overlap with yours. Link individual papers from <a href="./publications.html">Publications</a> rather than describing them here.</p>
+<p><span class="eyebrow"></span>Cross-cutting toolkit</p>
+<p>Across these themes, we use <strong>statistical hydrology, long-term climate data, climate-model ensembles, data-driven analysis, atmospheric diagnostics, hydrologic and hydraulic models, and resilience analysis.</strong></p>
+<p>The common goal is to connect <strong>changing climate → hydroclimate extremes → system impacts → resilience</strong> while keeping individual research questions flexible as the lab develops.</p>
 
 
 
@@ -619,7 +628,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <p>Water-Energy Resilience Lab (WERL)</p>
 </div>   
     <div class="nav-footer-center">
-<p>Department of Civil Engineering, Gyeonggi University, Suwon</p>
+<p>Department of Civil and Energy Engineering, Gyeonggi University, South Korea</p>
 </div>
     <div class="nav-footer-right">
 <p>© 2026</p>

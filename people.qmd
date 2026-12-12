@@ -52,19 +52,52 @@ Department of Civil and Energy Engineering
 
 <hr class="people-rule">
 
+[]{.eyebrow}Undergraduate Researchers
+
+::: {.student-profile}
+![](images/cheon-yeongho.jpg)
+
+**Cheon Yeongho 천영호** joined WERL in 2026 as an undergraduate researcher.
+*(서너 문장으로 교체: 전공과 학년, 연구실에서 맡고 있는 일, 관심 분야 순.
+사진 오른쪽을 지나 아래까지 글이 흐르는 구조라 세 문장 이상이어야 모양이 선다.)*
+:::
+
+::: {.student-profile}
+![](images/hong-minhyeok.jpg)
+
+**Hong Minhyeok 홍민혁** joined WERL in 2026 as an undergraduate researcher.
+*(서너 문장으로 교체)*
+:::
+
+::: {.student-profile}
+![](images/kim-yeowon.jpg)
+
+**Kim Yeowon 김여원** joined WERL in 2026 as an undergraduate researcher.
+*(서너 문장으로 교체)*
+:::
+
+::: {.student-profile}
+![](images/kang-yun.jpg)
+
+**Kang Yun 강윤** joined WERL in 2026 as an undergraduate researcher.
+*(서너 문장으로 교체)*
+:::
+
+::: {.student-profile}
+![](images/lee-suhyeon.jpg)
+
+**Lee Suhyeon 이수현** joined WERL in 2026 as an undergraduate researcher.
+*(서너 문장으로 교체)*
+:::
+
+<hr class="people-rule">
+
 []{.eyebrow}Graduate Students
 
-*New members coming soon.*
+*We are recruiting. See [Contact](contact.qmd) for how to get in touch.*
 
-<!--
-:::: {.student-profile}
-![](images/student-name.jpg)
+<hr class="people-rule">
 
-::: {}
-### Student Name
-[]{.role}M.S. Student, since 2026
+[]{.eyebrow}Alumni
 
-One line on what they work on.
-:::
-::::
--->
+*None yet.*

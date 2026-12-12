@@ -6,13 +6,13 @@ Courses at Kyonggi University, Department of Civil and Energy Engineering.
 
 <hr>
 
-[]{.eyebrow}
+[]{.eyebrow}Undergraduate
 
 ### Environmental Hydraulics 환경수리학
 
 *(2026, Fall)*
 
-### Digital Water Environment Design 디지털물환경디자인인
+### Digital Water Environment Design 디지털 물환경 디자인
 
 *(2026, Fall)*
 

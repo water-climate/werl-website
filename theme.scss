@@ -416,3 +416,42 @@ hr {
   }
 }
 
+
+/* 학생 프로필 — 사진을 왼쪽에 띄우고 글이 옆과 아래를 감싸고 흐른다 */
+.student-profile {
+  margin-bottom: 2.1rem;
+  line-height: 1.62;
+}
+
+.student-profile > p:first-of-type {
+  float: left;
+  margin: 0.25rem 1.4rem 0.5rem 0;
+}
+
+.student-profile img {
+  display: block;
+  width: 150px;
+  height: 190px;
+  max-width: none;
+  object-fit: cover;
+  object-position: center center;
+  border-radius: 4px;
+}
+
+/* 다음 사람이 앞사람 사진 옆으로 올라붙지 않게 막는다 */
+.student-profile::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.student-profile strong:first-of-type {
+  font-size: 1.05rem;
+}
+
+@media (max-width: 576px) {
+  .student-profile > p:first-of-type {
+    float: none;
+    margin: 0 0 0.8rem 0;
+  }
+}

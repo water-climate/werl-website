@@ -1,11 +1,17 @@
 ---
 title: "Publications"
 bibliography: references.bib
+csl: werl.csl
 nocite: |
   @*
+filters:
+  - path: pub-by-year.lua
+    at: post-render
 ---
 
 <hr>
+
+[<sup>†</sup> Co-first authors]{.pub-legend}
 
 ::: {#refs}
 

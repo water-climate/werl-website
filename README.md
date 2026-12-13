@@ -1,6 +1,6 @@
-# WERL 연구실 홈페이지
+# CWER Lab 연구실 홈페이지
 
-Water-Energy Resilience Lab (WERL) · 경기대학교
+Climate–Water–Energy Resilience Lab (CWER Lab) · 경기대학교
 
 Quarto로 만들어졌고 GitHub Pages로 배포됩니다.
 

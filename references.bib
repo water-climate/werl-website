@@ -2,14 +2,13 @@
 % WERL — Water-Energy Resilience Lab
 % Publication list
 %
-% Sorted newest first. To add a paper, paste its BibTeX entry under the
-% matching year heading below. The Publications page updates on the next
-% render — nothing else needs to change.
+% To add a paper, paste its BibTeX entry anywhere in this file. The
+% Publications page sorts by year on its own (pub-by-year.lua).
 %
-% Removed from the Google Scholar export:
-%   - KEI 기초연구보고서 (Causal Inference Approaches..., 2024)  — report
-%   - "ExpectedTheoretical Annual Exceedances Minima..."        — duplicate of
-%     stagge2025expected, with tracked-changes text merged into the title
+% Domestic (Korean) journal papers: add the line
+%     keywords  = {domestic},
+% to the entry. Everything else is listed under International Journals.
+%
 % ===========================================================================
 
 
@@ -26,6 +25,54 @@
   % TODO: add journal, volume, pages, doi once accepted
 }
 
+@article{kim2026urban,
+  author  = {Kim, JiHyun and Sung, Kyungmin and Kim, Yeonjoo},
+  title   = {The effect of urban heat on green roof retention performance},
+  journal = {Earth's Future},
+  year    = {2026},
+  pubstate = {inpress}
+}
+
+@article{kim2026global,
+  author  = {Kim, JiHyun and Sung, Kyungmin and AghaKouchak, Amir and
+             Kim, Yeonjoo},
+  keywords = {cofirst=2},
+  title   = {Global transition to a heatwave new normal: emergence timing and
+             population exposure},
+  journal = {Earth's Future},
+  year    = {2026},
+  pubstate = {inpress}
+}
+
+@article{sung2026seasonal,
+  author    = {Sung, Kyungmin and Kim, Taereem and Chae, Yeora and
+               Kim, JiHyun},
+  title     = {Seasonal divergence in compound heatwave--extreme precipitation
+               events},
+  journal   = {Scientific Reports},
+  year      = {2026},
+  doi       = {10.1038/s41598-026-71636-6},
+  publisher = {Springer Nature}
+  % TODO: add volume and article number once assigned
+}
+
+@article{bungard2026hydraulic,
+  author    = {Bungard, Sarah E. and Bohrer, Gil and Tallant, Jason M. and
+               Gough, Christopher M. and Sung, Kyungmin and
+               Stagge, James H. and Lenters, John D. and
+               Vogel, Christoph S. and Nave, Lucas E. and
+               Atkins, Jeff W. and Classen, Aim{\'e}e T.},
+  title     = {Hydraulic Trait Strategies Lead to Divergent Tree Growth
+               Responses to Multidecadal Climate Variability},
+  journal   = {Journal of Geophysical Research: Biogeosciences},
+  volume    = {131},
+  number    = {10},
+  pages     = {e2026JG009928},
+  year      = {2026},
+  doi       = {10.1029/2026JG009928},
+  publisher = {Wiley}
+}
+
 
 % --------------------------------------------------------------------------
 % 2025
@@ -36,6 +83,7 @@
   title     = {Spatio-temporal analysis of compound drought-heatwave events in
                Korea reveals summer intensification trends},
   journal   = {Journal of Korea Water Resources Association},
+  keywords  = {domestic},
   volume    = {58},
   number    = {9},
   pages     = {771--779},
@@ -83,6 +131,7 @@
                seasonal precipitation climatology through observation and
                high-resolution climate change scenarios},
   journal   = {Journal of Korea Water Resources Association},
+  keywords  = {domestic},
   volume    = {58},
   number    = {4},
   pages     = {359--373},
@@ -264,6 +313,7 @@
   title     = {Derivation of modified {Anderson-Darling} test statistics and
                power test for the {Gumbel} distribution},
   journal   = {Journal of Korea Water Resources Association},
+  keywords  = {domestic},
   volume    = {43},
   number    = {9},
   pages     = {813--822},
@@ -272,43 +322,3 @@
 }
 
 
-% --------------------------------------------------------------------------
-% Conference proceedings
-% --------------------------------------------------------------------------
-
-@inproceedings{sung2010calibration,
-  author       = {Sung, Kyungmin and Goo, Yeo-Joo and Kim, Tae-Soon and
-                  Heo, Jun-Haeng},
-  title        = {Calibration of real time rainfall data using mutual
-                  information and artificial neural network},
-  booktitle    = {Proceedings of the Korea Water Resources Association
-                  Conference},
-  pages        = {1269--1273},
-  year         = {2010},
-  organization = {Korea Water Resources Association}
-}
-
-
-% --------------------------------------------------------------------------
-% Theses
-%
-% Kept here because they are not reports, but plenty of lab sites leave them
-% off the main list. Delete this block if you would rather they not appear.
-% --------------------------------------------------------------------------
-
-@phdthesis{sung2022modeling,
-  author = {Sung, Kyungmin},
-  title  = {Modeling Multi-centennial Nonstationary Variability in
-            Meteorological Drought and Pluvials: Linking Paleoclimate,
-            Observations, and Future Projections},
-  year   = {2022},
-  school = {Ohio State University}
-}
-
-@mastersthesis{sung2017effects,
-  author = {Sung, Kyungmin},
-  title  = {Effects of Flood Control Strategies on Long-Term Flood Resilience
-            under Socio-Hydrological Disturbances},
-  year   = {2017},
-  school = {Purdue University}
-}

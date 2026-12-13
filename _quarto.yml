@@ -3,14 +3,14 @@ project:
   output-dir: _site
 
 website:
-  title: "WERL"
-  description: "Water-Energy Resilience Lab — Gyeonggi University"
+  title: "CWER Lab"
+  description: "Climate–Water–Energy Resilience Lab — Kyonggi University"
   site-url: "https://water-climate.github.io/werl-website"
  # favicon: images/favicon.png
 
   navbar:
  #   logo: images/logo.png
-    title: "Water-Energy Resilience Lab"
+    title: "Climate–Water–Energy Resilience Lab"
     title-block-banner: images/banner.jpg
     title-block-banner-color: white
     
@@ -32,8 +32,8 @@ website:
         text: "KO"
 
   page-footer:
-    left: "Water-Energy Resilience Lab (WERL)"
-    center: "Department of Civil and Energy Engineering, Gyeonggi University, South Korea"
+    left: "Climate–Water–Energy Resilience Lab (CWER Lab)"
+    center: "Department of Civil and Energy Engineering, Kyonggi University, South Korea"
     right: "&copy; 2026"
 
 format:

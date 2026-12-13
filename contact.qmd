@@ -26,9 +26,13 @@ Prospective graduate students interested in **long-term climate variability, com
 
 ### Undergraduate researchers · 학부연구생
 
-Undergraduate students who want to gain research experience are welcome. Experience with R, Python, GIS, or statistics is helpful, but not required; willingness to learn and sustained curiosity are more important.
+We are not taking on new undergraduate researchers at the moment. However, students interested in **spatiotemporal analysis of climate change, water–energy systems, or infrastructure resilience** are always welcome to get in touch.
 
-기후 재난에 대한 시공간 분석, 물-에너지와 기반시설 회복력에 관련한 연구 경험을 쌓고 싶은 학부생 역시 언제든지 환영합니다. 
+<!-- Use again when recruiting undergraduates:
+Undergraduate students who want to gain research experience are welcome. Experience with R, Python, GIS, or statistics is helpful, but not required; willingness to learn and sustained curiosity are more important.
+-->
+
+현재 학부연구생은 추가로 모집하지 않습니다. 그러나 **기후변화에 대한 시공간 분석, 물–에너지와 기반시설 회복력**에 관련한 연구에 관심이 있는 학생은 언제든 상담 요청해주세요.
 
 ### Visiting researchers and collaborators
 

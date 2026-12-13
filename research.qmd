@@ -1,5 +1,7 @@
 ---
 title: "Research"
+title-block-banner: images/research_cover.jpg
+title-block-banner-color: white
 ---
 
 Our research is organized around four broad, connected themes. Together they examine how hydroclimate extremes change over time, how multiple hazards interact, and how climate information can be translated into more resilient water and infrastructure systems.

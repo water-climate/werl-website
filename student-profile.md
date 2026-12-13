@@ -58,7 +58,7 @@
 ::: {.student-profile}
 ![](images/cheon-yeongho.jpg)
 
-**Cheon Yeongho 천영호** joined WERL in 2026 as an undergraduate researcher.
+**Cheon Yeongho 천영호** joined CWER Lab in 2026 as an undergraduate researcher.
 한 사람당 서너 문장. 전공과 학년, 연구실에서 맡고 있는 일, 관심 분야 순으로
 쓴다. 사진 오른쪽을 지나 아래까지 글이 흐르므로 세 문장 이상이어야 레이아웃이
 제대로 선다.
@@ -67,25 +67,25 @@
 ::: {.student-profile}
 ![](images/hong-minhyeok.jpg)
 
-**Hong Minhyeok 홍민혁** joined WERL in 2026 as an undergraduate researcher.
+**Hong Minhyeok 홍민혁** joined CWER Lab in 2026 as an undergraduate researcher.
 :::
 
 ::: {.student-profile}
 ![](images/kim-yeowon.jpg)
 
-**Kim Yeowon 김여원** joined WERL in 2026 as an undergraduate researcher.
+**Kim Yeowon 김여원** joined CWER Lab in 2026 as an undergraduate researcher.
 :::
 
 ::: {.student-profile}
 ![](images/kang-yun.jpg)
 
-**Kang Yun 강윤** joined WERL in 2026 as an undergraduate researcher.
+**Kang Yun 강윤** joined CWER Lab in 2026 as an undergraduate researcher.
 :::
 
 ::: {.student-profile}
 ![](images/lee-suhyeon.jpg)
 
-**Lee Suhyeon 이수현** joined WERL in 2026 as an undergraduate researcher.
+**Lee Suhyeon 이수현** joined CWER Lab in 2026 as an undergraduate researcher.
 :::
 
 <hr class="people-rule">
